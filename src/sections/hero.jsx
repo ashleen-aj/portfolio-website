@@ -73,23 +73,26 @@ function Hero() {
           <div className="flex gap-6 mt-8 text-2xl">
 
             <a
-              href="https://github.com/"
+              href="https://github.com/ashleenaj"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
-              <FaGithub className="hover:text-blue-400 transition" />
+              <FaGithub className="px-8 py-3 bg-cyan-600 rounded-lg font-semibold transition" />
+              view projects
             </a>
 
             <a
               href="https://linkedin.com/in/ashleenaj/"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
-              <FaLinkedin className="hover:text-blue-400 transition" />
+              <FaLinkedin className="px-8 py-3 bg-cyan-600 rounded-lg font-semibold transition" />
+              view profile
             </a>
 
             <a href="mailto:ashleenarimboor@gmail.com">
-              <FaEnvelope className="hover:text-blue-400 transition" />
+              <FaEnvelope className="px-8 py-3 bg-cyan-600 rounded-lg font-semibold transition" />
+              contact me
             </a>
 
           </div>
